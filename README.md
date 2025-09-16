@@ -17,7 +17,7 @@ A React application that allows users to search for books using the [Open Librar
 - **Need:** Alex wants to quickly search for books for study and leisure.  
 
 ## 🔗 Live Demo
-[Click here to view app](https://your-app-link.csb.app)
+[Click here to view app](https://exquisite-tartufo-38afb3.netlify.app/)
 
 ## 📂 How to Run Locally
 ```bash
